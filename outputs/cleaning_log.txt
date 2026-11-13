@@ -1,0 +1,15 @@
+Cleaning log
+============
+Loaded raw file (all products)                            777,959 rows
+Kept credit card products                                  90,108 rows
+Removed prepaid / gift / payroll cards                     90,053 rows
+Removed duplicate complaint IDs                            90,053 rows
+Dropped rows missing required fields                       90,053 rows
+Dropped partial month after 2017-04-30                     89,601 rows
+
+Missing state filled with 'Unknown': 735
+Date range: 2011-12-01 to 2017-04-30
+Companies: 425
+Issues: 47
+On-time response rate: 98.9%
+Saved to: data/processed/credit_card_complaints.csv

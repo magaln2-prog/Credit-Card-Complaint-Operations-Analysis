@@ -2,7 +2,7 @@
 .venv/
 
 # Raw data (too large for GitHub; download from Kaggle)
-data/raw/
+data/
 
 # Python cache
 __pycache__/
