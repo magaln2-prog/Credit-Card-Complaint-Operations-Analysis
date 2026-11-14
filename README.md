@@ -4,7 +4,7 @@
 
 This project analyzes **89,601 credit card complaints** filed with the Consumer Financial Protection Bureau (CFPB) between December 2011 and April 2017. I cleaned the data in Python (pandas), stored it in SQLite, and used SQL to measure complaint trends, top issues, and on-time response rates by company. I then flagged weeks with unusually high complaint volume and traced each spike back to the issue that drove it. Results are summarized in Excel PivotTables and an interactive Tableau Public dashboard.
 
-**[View the interactive Tableau dashboard](https://public.tableau.com/views/CreditCardComplaintOperationsAnalysis/Dashboard1)**
+**[View the interactive Tableau dashboard](https://public.tableau.com/views/CreditCardComplaintOperationsAnalysis/Dashboard1)** · **[Read the findings deck (PDF)](slides/Credit%20Card%20Complaint%20Operations.pdf)**
 
 ![Tableau dashboard](images/dashboard.png)
 
@@ -52,6 +52,7 @@ Full row counts for each cleaning step are in [outputs/cleaning_log.txt](outputs
 ├── export_results.py         # Step 3: run the SQL and save results to outputs/
 ├── outputs/                  # query results (CSV) + cleaning log
 ├── excel/                    # PivotTable workbook
+├── slides/                   # findings deck (PDF)
 └── images/                   # dashboard screenshot
 ```
 
