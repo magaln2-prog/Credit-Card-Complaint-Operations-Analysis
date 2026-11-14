@@ -1,0 +1,24 @@
+week_start,complaints,avg_prev_8,z_score,top_driver_issue,driver_complaints,driver_avg_prev_8,pct_of_excess_explained
+2012-03-05,411,282.4,4.48,Billing disputes,71,39.9,24.0
+2012-05-14,513,273.1,8.74,Collection practices,44,12.6,13.0
+2012-06-18,651,311.6,3.65,APR or interest rate,92,37.8,16.0
+2012-10-01,331,260.3,2.56,Credit reporting,37,17.5,28.0
+2013-02-11,330,255.5,2.32,Billing disputes,57,42.1,20.0
+2013-03-04,339,277.5,2.06,Billing disputes,81,43.5,61.0
+2013-09-16,290,241.4,2.48,Identity theft / Fraud / Embezzlement,28,17.1,22.0
+2014-01-06,271,219.8,2.24,Identity theft / Fraud / Embezzlement,33,20.0,25.0
+2014-01-13,292,223.8,2.37,APR or interest rate,27,14.3,19.0
+2014-02-03,338,249.8,2.38,Billing disputes,63,34.5,32.0
+2014-04-28,370,283.8,4.18,Billing disputes,80,53.9,30.0
+2015-02-02,322,249.6,2.07,Closing/Cancelling account,42,16.4,35.0
+2015-02-09,372,259.1,2.61,Closing/Cancelling account,71,19.8,45.0
+2015-02-16,390,271.8,2.0,Closing/Cancelling account,80,26.0,46.0
+2015-04-27,436,316.9,3.96,Advertising and marketing,50,15.1,29.0
+2015-07-06,410,324.4,3.69,Other,60,35.5,29.0
+2015-08-24,460,333.9,3.58,Billing disputes,86,55.5,24.0
+2016-01-11,398,327.1,2.04,Billing disputes,73,50.0,32.0
+2016-06-20,401,345.0,2.36,Other,60,43.9,29.0
+2016-07-25,469,369.5,2.43,Billing disputes,85,62.0,23.0
+2016-09-05,489,438.3,2.24,Unsolicited issuance of credit card,36,10.0,51.0
+2016-09-19,534,458.8,3.09,Closing/Cancelling account,43,27.5,21.0
+2016-09-26,559,466.9,2.54,Other,74,54.8,21.0
